@@ -19,7 +19,7 @@
 
 import medcalc
 medcalc.medconsole.setConsoleGlobals(globals())
-from salome.kernel import MEDCALC
+import MEDCALC
 
 from medcalc.medconsole import saveWorkspace, cleanWorkspace
 from medcalc.medconsole import putInWorkspace, removeFromWorkspace

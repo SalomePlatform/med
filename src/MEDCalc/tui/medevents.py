@@ -18,8 +18,8 @@
 #
 
 import medcalc
-from salome.kernel import SALOME_CMOD
-from salome.kernel import salome
+import SALOME
+import salome
 
 dataManager = medcalc.medcorba.factory.getDataManager()
 
@@ -36,7 +36,7 @@ def connectEventListener():
   try:
     eventListenerIOR = dataManager.getEventListenerIOR()
     __eventListener = salome.orb.string_to_object(eventListenerIOR)
-  except SALOME_CMOD.SALOME_Exception as e:
+  except SALOME.SALOME_Exception as e:
     medcalc.wrn("The event listener is not running yet")
     msg ="When you'll have loaded the MED GUI, "
     msg+="call explicitly \"medcalc.medevents.connectEventListener()\" "
@@ -81,7 +81,7 @@ connectEventListener()
 #
 # Note that these functions are not part of the class FieldProxy so
 # that they could be used in another context than the FieldProxy instances
-from salome.kernel import MEDCALC
+import MEDCALC
 
 def __notifyGui(eventType, dataId=-1, filename="", presentationId=-1, msg=""):
   medEvent = MEDCALC.MedEvent(eventType, dataId, filename, presentationId, msg)

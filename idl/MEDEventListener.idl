@@ -53,7 +53,7 @@ module MEDCALC
     string        msg;
   };
 
-  interface MEDEventListener: SALOME_CMOD::GenericObj {
+  interface MEDEventListener: SALOME::GenericObj {
     void processMedEvent(in MedEvent event);
   };
 };

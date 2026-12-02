@@ -57,7 +57,7 @@ void XmedConsoleDriver::setup() {
 #endif
     commands += "import medcalc";
     commands += "medcalc.medconsole.setConsoleGlobals(globals())";
-    commands += "from salome.kernel import MEDCALC";
+    commands += "import MEDCALC";
     commands += "";
     commands += "from medcalc.medconsole import saveWorkspace, cleanWorkspace";
     commands += "from medcalc.medconsole import putInWorkspace, removeFromWorkspace";

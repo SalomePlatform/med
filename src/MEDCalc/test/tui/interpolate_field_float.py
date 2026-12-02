@@ -2,7 +2,7 @@
 
 import os
 import sys
-from salome.kernel import salome
+import salome
 
 salome.salome_init()
 
@@ -14,7 +14,7 @@ import pvsimple as pvs
 
 import medcalc
 medcalc.medconsole.setConsoleGlobals(globals())
-from salome.kernel import MEDCALC
+import MEDCALC
 from medcalc.medconsole import accessField
 
 from medcalc_testutils import GetMEDFileDirTUI

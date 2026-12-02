@@ -23,7 +23,7 @@ import CORBA
 import MEDCouplingCorbaServantTest_idl
 import MEDCouplingCorbaSwigTest
 from MEDCouplingClient import *
-from salome.kernel import MEDCouplingCorbaServant_idl
+import MEDCouplingCorbaServant_idl
 import threading
 
 class MEDCouplingCorbaServBasicsTestClt(unittest.TestCase):
