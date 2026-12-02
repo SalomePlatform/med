@@ -38,7 +38,7 @@ class MEDCouplingMeshFieldFactoryComponentPy(MEDCouplingCorbaServantTest_idl._0_
         self._orb.shutdown(0)
 
     def get1DMesh(self):
-        from salome.kernel import SALOME_MED
+        import SALOME_MED
         mesh=self._test.build1DMesh()
         ret=MEDCouplingUMeshServant._this(mesh)
         assert isinstance(ret,SALOME_MED._objref_MEDCouplingUMeshCorbaInterface)

@@ -24,11 +24,11 @@ import unittest
 class TestFields(unittest.TestCase):
 
     def setUp(self):
-        from salome.kernel import salome
+        import salome
         salome.salome_init()
 
     def processGuiEvents(self):
-        from salome.kernel import salome
+        import salome
         if salome.sg.hasDesktop():
             salome.sg.updateObjBrowser();
             import SalomePyQt

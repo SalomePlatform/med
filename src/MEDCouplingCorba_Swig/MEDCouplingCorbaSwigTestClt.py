@@ -21,7 +21,7 @@
 import MEDCouplingCorbaSwigTest
 from MEDCouplingClient import *
 
-from salome.kernel import MEDCouplingCorbaServant_idl
+import MEDCouplingCorbaServant_idl
 import CORBA
 
 orb=CORBA.ORB_init([''])

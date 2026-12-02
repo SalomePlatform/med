@@ -27,7 +27,7 @@ module MEDCALC
 
   typedef sequence<string> CommandsList;
 
-  interface MEDCommandsHistoryManager : SALOME_CMOD::GenericObj
+  interface MEDCommandsHistoryManager : SALOME::GenericObj
   {
 
     void addCommand(in string command);

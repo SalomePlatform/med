@@ -22,7 +22,7 @@ from time import sleep
 
 import medcalc
 medcalc.medconsole.setConsoleGlobals(globals())
-from salome.kernel import MEDCALC
+import MEDCALC
 from medcalc.medconsole import accessField
 
 from medcalc_testutils import GetMEDFileDirTUI
